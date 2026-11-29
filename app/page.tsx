@@ -47,7 +47,7 @@ export default function Portfolio() {
 <a className="btn btn-primary" href="#proyek">Lihat Proyek
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M7 17 17 7"></path><path d="M8 7h9v9"></path></svg>
 </a>
-<a className="btn btn-ghost" href="/assets/11a33adfe0bf3df7.pdf" download="CV-Satria-Dava-Riansa.pdf">Unduh CV
+<a className="btn btn-ghost" href="/assets/cv_satria.pdf" download="CV-Satria-Dava-Riansa.pdf">Unduh CV
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path><path d="M12 15V3"></path></svg>
 </a>
 </div>
